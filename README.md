@@ -25,8 +25,8 @@ Desde la carpeta del repositorio, ejecutar:
     python pruebas.py
     python rendimiento.py
 
-Consulte también CONTRIBUTING.md, docs/INTEGRACION.md y
-docs/PEP8_Y_RIESGOS.md.
+Consulte también CONTRIBUTING.md, docs/INTEGRACION.md,
+docs/PEP8_Y_RIESGOS.md y docs/REVISION_TECNICA_GRUPO57.md.
 
 ## Precisión académica y advertencias
 
@@ -40,9 +40,9 @@ registros y repeticiones. NO se ha demostrado implementación industrial.
 
 ## Cambios necesarios para cumplir la guía
 
-Grupo confirmado: **57**. Este repositorio es público, pero su nombre contiene el sufijo provisional `pruebaaa`. Debe renombrarse
-202037696_Grupo57 (grupo confirmado) y hacerse
-público en la configuración de GitHub. El grupo debe publicar el enlace
+Grupo confirmado: **57**. Este repositorio ya es público.
+Su nombre contiene el sufijo provisional `pruebaaa`; en **Settings →
+General → Repository name** debe cambiarse a `202037696_Grupo57`. El grupo debe publicar el enlace
 en el foro UNAD, aportar los códigos originales de sus integrantes y
 guardar capturas reales del foro, commits, Contributors y coevaluación.
 No se atribuyen commits de una sola cuenta a otros estudiantes.
