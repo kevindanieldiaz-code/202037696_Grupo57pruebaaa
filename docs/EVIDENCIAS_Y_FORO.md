@@ -5,9 +5,10 @@
 - Grupo colaborativo confirmado: **57**.
 - Cuenta conectada: kevindanieldiaz-code.
 - Repositorio público provisional: https://github.com/kevindanieldiaz-code/202037696_Grupo57pruebaaa
-- PR #1 fue fusionada en el repositorio anterior HOLLAAA; no representa una PR del repositorio nuevo.
-- Validación automatizada con resultado exitoso:
-  https://github.com/kevindanieldiaz-code/202037696_Grupo57pruebaaa/actions/runs/47197537167
+- La PR #1 del **nuevo** repositorio fue fusionada:
+  https://github.com/kevindanieldiaz-code/202037696_Grupo57pruebaaa/pull/1
+- Las 18 pruebas se ejecutaron localmente en el trabajo previo.
+  En el nuevo repositorio aún no se verificó una ejecución de GitHub Actions.
 - Una sola cuenta realizó los commits de integración.
 - Las pruebas de Python se ejecutaron localmente (18 casos).
 
